@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="https://openlayers.org/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Using OpenLayers with Vite</title>
+</head>
+
+<body>
+  <div class="grid-container">
+    <div class="grid-1">
+
+      <div class="sidebar">
+        <h2>Base Layers</h2>
+        <input type="radio" name="baseLayerRadioButton" value="OSMStandard" checked>OSM Standard<br>
+        <input type="radio" name="baseLayerRadioButton" value="OSMHumanitarian">OSM Humanitarian<br>
+        <input type="radio" name="baseLayerRadioButton" value="CartoDarkAll">Carto Dark All<br>
+        <input type="radio" name="baseLayerRadioButton" value="StamenTerrain">Stamen Terrain<br>
+        <input type="radio" name="baseLayerRadioButton" value="StamenToner">Stamen Toner<br>
+
+        <h2>Layers</h2>
+        <input type="checkbox" name="rasterTileLayerCheckbox" value="TileArcGISLayer">Tile ArcGIS Layer<br>
+        <input type="checkbox" name="rasterTileLayerCheckbox" value="NOAAWMSLayer">NOAA WMS Layer<br>
+        <input type="checkbox" name="rasterTileLayerCheckbox" value="TileDebugLayer">Tile Debug Layer<br>
+        <input type="checkbox" name="rasterTileLayerCheckbox" value="openStreetMapFragmentStatic">OpenStreetMap Fragment
+        Static<br>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div id="map"></div>
+    </div>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
